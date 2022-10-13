@@ -1,5 +1,4 @@
 Welcome to the Gr-affable wiki!
-# How to Contribute?
 
 Gr-affable | Hello FOSS 2022 | Web and Coding Club
 
@@ -71,4 +70,4 @@ git pull <link of the repository that you cloned>
     1. Click on **Open a pull request**
     2. Give a suitable title and description about your pull request to let the owner know about your contribution. Finally click on **Create pull request**
 
-### If you face any other difficulty or problem, do reach out to any of us on Hello FOSS MS Teams!
+If you face any other difficulty or problem, do reach out to any of us on Hello FOSS MS Teams!
